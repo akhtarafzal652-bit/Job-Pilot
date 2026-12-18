@@ -11,7 +11,7 @@ import os
 import re
 
 import streamlit as st
-from Groq import Groq
+import Groq
 
 # ----------------------------------------------------------------------------
 # Page config & styling
